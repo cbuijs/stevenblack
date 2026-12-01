@@ -1,5 +1,5 @@
 ! Title: FAKENEWS Allow/Block List (DNS)
-! Version: 1796062743
+! Version: 1796149143
 ||100percentfedup.com^
 ||20minutenews.com^
 ||21stcenturywire.com^
