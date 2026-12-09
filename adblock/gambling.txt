@@ -1,5 +1,5 @@
 ! Title: GAMBLING Allow/Block List (DNS)
-! Version: 1796753943
+! Version: 1796840343
 ||007win.com^
 ||007win.org^
 ||007win.shop^
@@ -1560,6 +1560,7 @@
 ||flumecasino.com^
 ||fm88.com^
 ||fm88.vip^
+||fo88.rugby^
 ||folkeautomaten.com^
 ||fonbet.com^
 ||footballpools.com^
@@ -1831,6 +1832,7 @@
 ||hit.club^
 ||hit1.club^
 ||hit68.net^
+||hitam8.com^
 ||hitclub.bi^
 ||hitclub.blue^
 ||hitclub.cafe^
@@ -1878,6 +1880,8 @@
 ||hubet.com^
 ||hughesbet.com^
 ||hunkybingo.com^
+||huvip.food^
+||huvip.surf^
 ||hypedrop.com^
 ||hypercasino.com^
 ||i9-bet.com^
@@ -3097,6 +3101,7 @@
 ||quaysogame.com^
 ||queenvegas.com^
 ||quickraiseup.com^
+||quyquytam8.com^
 ||racebets.com^
 ||racvl.fun^
 ||rajahbet.com^
@@ -4317,12 +4322,14 @@
 ||yylive.xyz^
 ||z17phwin.cc^
 ||zalomomo.com^
+||zbet.archi^
 ||zbet.com^
 ||zbet.dev^
 ||zbet.fun^
 ||zbet.me^
 ||zbet.tv^
 ||zbet.ws^
+||zbetchinhhang.com^
 ||zebrabet.com.au^
 ||zenitbet.com^
 ||zet88.com^
