@@ -1,5 +1,5 @@
 ! Title: GAMBLING Allow/Block List (DNS)
-! Version: 1798309143
+! Version: 1798395543
 ||007win.com^
 ||007win.org^
 ||007win.shop^
@@ -42,6 +42,7 @@
 ||11win.free^
 ||11win.garden^
 ||11win.gripe^
+||11win.haus^
 ||11win.link^
 ||11win.llc^
 ||11win.mobi^
@@ -397,6 +398,7 @@
 ||9bet.diy^
 ||9bet.es^
 ||9bet.estate^
+||9bet.financial^
 ||9bet.fund^
 ||9bet.green^
 ||9bet.krd^
@@ -1337,6 +1339,7 @@
 ||du88.pro^
 ||du88.rent^
 ||du88.sh^
+||du88.stream^
 ||du88.tips^
 ||du88.tours^
 ||du88.wales^
@@ -2310,6 +2313,7 @@
 ||ku88.accountant^
 ||ku88.capital^
 ||ku88.cool^
+||ku88.dance^
 ||ku88.fun^
 ||ku88.okinawa^
 ||ku88.pro^
@@ -2738,6 +2742,7 @@
 ||mu90.com^
 ||mu92.com^
 ||mu922.com^
+||mubet.band^
 ||mubet.best^
 ||mubet.care^
 ||mubet.dev^
@@ -3770,6 +3775,7 @@
 ||tx88.la^
 ||tx88.land^
 ||tx88.llc^
+||tx88.management^
 ||tx88.navy^
 ||tx88.now^
 ||tx88.onl^
@@ -3889,6 +3895,7 @@
 ||vic88.net^
 ||vicclub.ac^
 ||vicclub.at^
+||vicclub.bot^
 ||vicclub.host^
 ||vicclub.id^
 ||vicclub.ink^
@@ -4040,6 +4047,7 @@
 ||vu88.ws^
 ||vua88.app^
 ||vua88.biz^
+||vua88.casa^
 ||vua88.club^
 ||vua88.com^
 ||vua88.diy^
@@ -4047,6 +4055,7 @@
 ||vua88.food^
 ||vua88.host^
 ||vua88.pub^
+||vua88.yachts^
 ||vuabai9.com^
 ||vuabai9vn.com^
 ||vuabet.com^

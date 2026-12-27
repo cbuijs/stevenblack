@@ -1,5 +1,5 @@
 ! Title: PORN Allow/Block List (DNS)
-! Version: 1798309144
+! Version: 1798395544
 ||0.oldgyhogola.com^
 ||0.xd-cdn.com^
 ||007angels.com^
@@ -16306,6 +16306,7 @@
 ||heo69.icu^
 ||heo69.top^
 ||heoav.com^
+||heoav.xyz^
 ||heodamtv.us^
 ||heodem.com^
 ||heohay.com^
@@ -19488,6 +19489,7 @@
 ||javhdz.pro^
 ||javhdz.pw^
 ||javhdz.red^
+||javhdz.tv^
 ||javhdz.wine^
 ||javheroine.com^
 ||javhihi.com^
@@ -27260,6 +27262,7 @@
 ||phimjavhd.pro^
 ||phimjavsex.blog^
 ||phimkhongche.com^
+||phimkk.blog^
 ||phimkk.com^
 ||phimkk.me^
 ||phimkk.net^
