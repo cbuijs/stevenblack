@@ -1,5 +1,5 @@
 ! Title: GAMBLING Allow/Block List (DNS)
-! Version: 1798741143
+! Version: 1798827543
 ||007win.com^
 ||007win.org^
 ||007win.shop^
